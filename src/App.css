@@ -1,0 +1,154 @@
+.app-container {
+  width: 90%;
+  max-width: 1230px;
+  min-height: 100vh;
+  margin: 12px auto;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.header {
+  border-bottom: 1px solid #dddddd;
+}
+
+.nav {
+  min-height: 60px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #111111;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #111111;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.profile-btn {
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 9px;
+}
+
+.hero {
+  padding: 90px 5% 85px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-text h1 {
+  max-width: 500px;
+  font-size: 36px;
+  line-height: 1.15;
+  margin: 0 0 15px;
+  color: #111111;
+}
+
+.hero-text p {
+  max-width: 500px;
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.btn {
+  padding: 11px 20px;
+  border: 1px solid #111111;
+  border-radius: 7px;
+  background: #111111;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: #ffffff;
+  color: #111111;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.hero-box {
+  width: 100%;
+  min-height: 280px;
+  border: 1px solid #cccccc;
+  background: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+  font-size: 14px;
+}
+
+.status-menu {
+  margin: -55px 5% 45px;
+  color: #555555;
+  font-size: 14px;
+}
+
+.features {
+  padding: 5px 5% 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  min-height: 145px;
+  padding: 25px;
+  border: 1px solid #dddddd;
+  border-radius: 11px;
+}
+
+.feature-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #111111;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer {
+  min-height: 100px;
+  padding: 20px 5%;
+  border-top: 1px solid #dddddd;
+}
+
+.footer p {
+  color: #888888;
+  font-size: 11px;
+}
